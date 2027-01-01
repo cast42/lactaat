@@ -8,3 +8,7 @@ dependencies = [
     "lactate-thresholds>=0.3.4",
     "vl-convert-python>=1.7.0",
 ]
+
+[tool.uv]
+# PyArrow wheels bundle Brotli; 26.0.1 fixes CVE-2026-111497.
+constraint-dependencies = ["pyarrow>=26.0.1"]
